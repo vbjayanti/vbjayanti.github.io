@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Home</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/main.css">
+    <script type="text/javascript" src="js/latexit.js" data-type="mathml"></script>
+    <script src="https://codecogs.com"></script>
+    <script>
+      LatexIT.add('p', true);
+      LatexIT.render('p', true);
+    </script>
+  </head>
+  <body>
+    <nav>
+  
+    <a href="/" class="btn btn-outline-primary current">Home</a>
+  
+    <a href="/about.html" class="btn btn-outline-primary">About</a>
+  
+    <a href="/blog.html" class="btn btn-outline-primary">Blog</a>
+  
+</nav>
+
+<h1>Hello Equations!</h1>
+Here are my formulas
+<div lang="latex">1+sin(x)^2+3</div>
+<ul>
+  <li lang="latex">x^2+y^2+z^2</li>
+  <li lang="latex">a^2+b^2</li>
+  <li lang="latex">
+    \begin{equation}
+    NPV = \sum_{t=0}^{n} \frac{CF_t}{(1 + i)^t}
+    \end{equation}
+  </li>
+</ul>
+
+<p>Where $CF_t$ is the net cash flow for period $t$, $i$ is the discount rate, and $n$ is the total number of periods.</p>
+<p>For a single future cash flow, the formula simplifies to:</p>
+
+<ul>
+  <li lang="latex">
+    \begin{equation}
+    NPV = \frac{F}{(1 + i)^n}
+    \end{equation}
+  </li>
+</ul>
+  </body>
+</html>
