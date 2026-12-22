@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Maxwell's Equations</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/main.css">
+    <script type="text/javascript" src="/js/latexit.js" data-type="mathml"></script>
+    <style>
+      .equation-banner {
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 28px;
+        padding: 38px 42px;
+        border-radius: 18px;
+        color: #ffffff;
+        background:
+          radial-gradient(circle at 82% 20%, rgba(118, 201, 255, 0.38), transparent 24%),
+          linear-gradient(135deg, #172554 0%, #1e3a8a 58%, #0f766e 100%);
+        box-shadow: 0 18px 40px rgba(30, 58, 138, 0.18);
+      }
+
+      .equation-banner::after {
+        content: "\2207  \00D7  E  =  -\2202B/\2202t";
+        position: absolute;
+        right: 28px;
+        bottom: -10px;
+        color: rgba(255, 255, 255, 0.10);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 46px;
+        font-style: italic;
+        white-space: nowrap;
+      }
+
+      .equation-banner h1 {
+        position: relative;
+        z-index: 1;
+        margin: 0 0 8px;
+        color: #ffffff;
+        font-size: clamp(36px, 6vw, 58px);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .equation-banner p {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        color: #dbeafe;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .equation-intro {
+        max-width: 760px;
+        font-size: 19px;
+        line-height: 1.7;
+      }
+
+      .equation-grid {
+        list-style: none;
+        margin: 22px 0 28px;
+        padding: 12px;
+        border: 1px solid #dbe5f0;
+        border-radius: 16px;
+        background: #f8fafc;
+        box-shadow: 0 10px 30px rgba(30, 58, 138, 0.08);
+      }
+
+      .equation-grid li {
+        margin: 0;
+        padding: 18px 20px;
+        border-bottom: 1px solid #e2e8f0;
+        text-align: center;
+      }
+
+      .equation-grid li:last-child {
+        border-bottom: 0;
+      }
+
+      .post-copy {
+        max-width: 760px;
+        line-height: 1.75;
+      }
+
+      @media (max-width: 700px) {
+        .equation-banner {
+          padding: 28px 24px;
+        }
+
+        .equation-banner::after {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+
+    <a href="/" class="btn btn-outline-primary">Home</a>
+
+    <a href="/about.html" class="btn btn-outline-primary">About</a>
+
+    <a href="/blog.html" class="btn btn-outline-primary">Blog</a>
+
+</nav>
+
+    <header class="equation-banner">
+      <h1>Maxwell's Equations</h1>
+      <p>22 Dec 2026 &nbsp;|&nbsp; VB Jayanti</p>
+    </header>
+
+<p class="equation-intro">James Clerk Maxwell's equations describe how electric and magnetic fields
+are generated and how they evolve together. In differential form, they are:</p>
+
+<ul class="equation-grid">
+  <li lang="latex">
+    \begin{equation}
+    \nabla \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0}
+    \end{equation}
+  </li>
+  <li lang="latex">
+    \begin{equation}
+    \nabla \cdot \mathbf{B} = 0
+    \end{equation}
+  </li>
+  <li lang="latex">
+    \begin{equation}
+    \nabla \times \mathbf{E}
+    = -\frac{\partial \mathbf{B}}{\partial t}
+    \end{equation}
+  </li>
+  <li lang="latex">
+    \begin{equation}
+    \nabla \times \mathbf{B}
+    = \mu_0 \mathbf{J}
+    + \mu_0 \varepsilon_0
+      \frac{\partial \mathbf{E}}{\partial t}
+    \end{equation}
+  </li>
+</ul>
+
+<p class="post-copy">The first equation, Gauss's law, relates electric flux to charge density.
+The second states that magnetic monopoles have not been observed: magnetic
+field lines do not begin or end. Faraday's law describes how a changing
+magnetic field induces an electric field, while Ampere-Maxwell's law
+describes how currents and changing electric fields generate magnetic fields.</p>
+
+<p class="post-copy">In general media, the equations can be written using the auxiliary fields
+$\mathbf{D}$ and $\mathbf{H}$:</p>
+
+<ul class="equation-grid">
+  <li lang="latex">
+    \begin{aligned}
+    \nabla \cdot \mathbf{D} &= \rho_f \\
+    \nabla \cdot \mathbf{B} &= 0 \\
+    \nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\
+    \nabla \times \mathbf{H} &= \mathbf{J}_f
+    + \frac{\partial \mathbf{D}}{\partial t}
+    \end{aligned}
+  </li>
+</ul>
+
+<p class="post-copy">For vacuum, Maxwell's equations predict electromagnetic waves whose speed
+is $c = 1/\sqrt{\mu_0\varepsilon_0}$.</p>
+
+    <script>
+      LatexIT.add('p', true);
+    </script>
+  </body>
+</html>
