@@ -1,0 +1,150 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Navier-Stokes Equations</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/main.css">
+    <script type="text/javascript" src="/js/latexit.js" data-type="mathml"></script>
+    <style>
+      .equation-banner {
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 28px;
+        padding: 38px 42px;
+        border-radius: 18px;
+        color: #ffffff;
+        background:
+          radial-gradient(circle at 82% 20%, rgba(118, 201, 255, 0.38), transparent 24%),
+          linear-gradient(135deg, #172554 0%, #1e3a8a 58%, #0f766e 100%);
+        box-shadow: 0 18px 40px rgba(30, 58, 138, 0.18);
+      }
+
+      .equation-banner::after {
+        content: "\2207 \00B7 u = 0";
+        position: absolute;
+        right: 28px;
+        bottom: -10px;
+        color: rgba(255, 255, 255, 0.10);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 46px;
+        font-style: italic;
+        white-space: nowrap;
+      }
+
+      .equation-banner h1 {
+        position: relative;
+        z-index: 1;
+        margin: 0 0 8px;
+        color: #ffffff;
+        font-size: clamp(36px, 6vw, 58px);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .equation-banner p {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        color: #dbeafe;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .equation-intro {
+        max-width: 760px;
+        font-size: 19px;
+        line-height: 1.7;
+      }
+
+      .equation-grid {
+        list-style: none;
+        margin: 22px 0 28px;
+        padding: 12px;
+        border: 1px solid #dbe5f0;
+        border-radius: 16px;
+        background: #f8fafc;
+        box-shadow: 0 10px 30px rgba(30, 58, 138, 0.08);
+      }
+
+      .equation-grid li {
+        margin: 0;
+        padding: 18px 20px;
+        border-bottom: 1px solid #e2e8f0;
+        text-align: center;
+      }
+
+      .equation-grid li:last-child {
+        border-bottom: 0;
+      }
+
+      .post-copy {
+        max-width: 760px;
+        line-height: 1.75;
+      }
+
+      @media (max-width: 700px) {
+        .equation-banner {
+          padding: 28px 24px;
+        }
+
+        .equation-banner::after {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/" class="btn btn-outline-primary">Home</a>
+      <a href="/about.html" class="btn btn-outline-primary">About</a>
+      <a href="/blog.html" class="btn btn-outline-primary">Blog</a>
+    </nav>
+
+    <header class="equation-banner">
+      <h1>Navier-Stokes Equations</h1>
+      <p>22 Dec 2026 &nbsp;|&nbsp; VB Jayanti</p>
+    </header>
+
+    <p class="equation-intro">The Navier-Stokes equations describe the motion of fluids, from flowing water to moving air. For an incompressible Newtonian fluid with constant density, they are:</p>
+
+    <ul class="equation-grid">
+      <li lang="latex">
+        \begin{equation}
+        \nabla \cdot \mathbf{u} = 0
+        \end{equation}
+      </li>
+      <li lang="latex">
+        \begin{equation}
+        \rho \left(
+        \frac{\partial \mathbf{u}}{\partial t}
+        + (\mathbf{u} \cdot \nabla)\mathbf{u}
+        \right)
+        = -\nabla p + \mu \nabla^2 \mathbf{u} + \mathbf{f}
+        \end{equation}
+      </li>
+    </ul>
+
+    <p class="post-copy">The first equation is the incompressibility condition: the fluid's velocity field has zero divergence, so its volume does not locally expand or shrink. The second is conservation of momentum. Its left side describes the fluid's mass times its acceleration; on the right, pressure gradients and viscosity act alongside any external body force.</p>
+
+    <p class="post-copy">Here $\mathbf{u}$ is velocity, $p$ is pressure, $\rho$ is density, and $\mu$ is dynamic viscosity. The vector $\mathbf{f}$ represents body force per unit volume, such as gravity. The nonlinear term $(\mathbf{u} \cdot \nabla)\mathbf{u}$ captures acceleration caused by changes in velocity from place to place.</p>
+
+    <p class="post-copy">The relative importance of inertia and viscosity is measured by the Reynolds number:</p>
+
+    <ul class="equation-grid">
+      <li lang="latex">
+        \begin{equation}
+        \mathrm{Re} = \frac{\rho U L}{\mu}
+        \end{equation}
+      </li>
+    </ul>
+
+    <p class="post-copy">A low Reynolds number means viscous effects dominate; at higher Reynolds numbers, inertial effects become more significant and the flow can become turbulent. To determine a particular flow, the equations are paired with initial and boundary conditions.</p>
+
+    <script>
+      LatexIT.add('p', true);
+    </script>
+  </body>
+</html>

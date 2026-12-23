@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>A Decision Tree Example</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/main.css">
+    <style>
+      .article-copy {
+        max-width: 760px;
+        line-height: 1.75;
+      }
+
+      .decision-tree {
+        max-width: 760px;
+        margin: 22px 0 28px;
+        padding: 20px 24px;
+        overflow-x: auto;
+        border: 1px solid #dbe5f0;
+        border-radius: 14px;
+        background: #f8fafc;
+        box-shadow: 0 10px 30px rgba(30, 58, 138, 0.08);
+      }
+
+      .decision-tree pre {
+        margin: 0;
+        font: 16px/1.8 ui-monospace, SFMono-Regular, Consolas, monospace;
+        white-space: pre;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/" class="btn btn-outline-primary">Home</a>
+      <a href="/about.html" class="btn btn-outline-primary">About</a>
+      <a href="/blog.html" class="btn btn-outline-primary">Blog</a>
+    </nav>
+
+    <h1>A Decision Tree Example</h1>
+    <p>06 Jan 2026 - Anonymous</p>
+
+    <p class="article-copy">A decision tree makes a prediction by following a sequence of simple questions. Each question splits the possibilities into branches, and each final leaf gives an outcome. Here is a small example for deciding whether to play outside:</p>
+
+    <figure class="decision-tree" aria-label="Decision tree for deciding whether to play outside">
+      <pre><code>Is it raining?
+├── Yes → Stay inside
+└── No  → Is it warm (20°C or above)?
+          ├── Yes → Play outside
+          └── No  → Stay inside</code></pre>
+    </figure>
+
+    <p class="article-copy">Start at the top and answer each question. If it is raining, the decision is “Stay inside.” If it is not raining, check the temperature: at least 20°C leads to “Play outside,” otherwise stay inside. The path from the root to a leaf is one complete decision rule.</p>
+
+    <p class="article-copy">In a machine-learning tree, the questions are chosen from features in example data. A training algorithm searches for splits that make the resulting groups more useful for predicting the target. For a classification task, that might mean making each group contain mostly one class. The tree is then evaluated on data it did not train on.</p>
+
+    <p class="article-copy">Trees are easy to interpret, but a very deep tree can memorize its training examples and perform poorly on new cases. Limiting its depth, requiring a minimum number of examples per leaf, or pruning unnecessary branches can help it generalize.</p>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Prioritization Techniques: ICE and WSJF</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/main.css">
+    <script type="text/javascript" src="/js/latexit.js" data-type="mathml"></script>
+    <style>
+      .article-copy {
+        max-width: 760px;
+        line-height: 1.75;
+      }
+
+      .formula-card {
+        max-width: 760px;
+        margin: 20px 0 26px;
+        padding: 18px 22px;
+        border: 1px solid #dbe5f0;
+        border-radius: 14px;
+        background: #f8fafc;
+        box-shadow: 0 10px 30px rgba(30, 58, 138, 0.08);
+        text-align: center;
+      }
+
+      .formula-card p {
+        margin: 0;
+      }
+
+      .example-table {
+        width: 100%;
+        max-width: 760px;
+        margin: 18px 0 28px;
+        border-collapse: collapse;
+      }
+
+      .example-table th,
+      .example-table td {
+        padding: 10px 12px;
+        border: 1px solid #dbe5f0;
+        text-align: left;
+      }
+
+      .example-table th {
+        background: #f1f5f9;
+      }
+
+      @media (max-width: 600px) {
+        .example-table {
+          font-size: 14px;
+        }
+
+        .example-table th,
+        .example-table td {
+          padding: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/" class="btn btn-outline-primary">Home</a>
+      <a href="/about.html" class="btn btn-outline-primary">About</a>
+      <a href="/blog.html" class="btn btn-outline-primary">Blog</a>
+    </nav>
+
+    <h1>Prioritization Techniques: ICE and WSJF</h1>
+    <p>05 Jan 2026 - jill</p>
+
+    <p class="article-copy">When a team has more ideas than time, prioritization frameworks can make trade-offs easier to discuss. ICE and WSJF both help rank work, but they emphasize different things. Their scores are decision aids, not objective measurements, so agree on scales and assumptions before comparing items.</p>
+
+    <h2>ICE: Impact, Confidence, Ease</h2>
+    <p class="article-copy">ICE is a quick way to compare ideas. Rate each one for its expected impact, confidence in that estimate, and ease of implementation. One common version multiplies the three ratings:</p>
+
+    <div class="formula-card">
+      <p lang="latex">
+        \begin{equation}
+        \mathrm{ICE} = \mathrm{Impact}
+        \times \mathrm{Confidence}
+        \times \mathrm{Ease}
+        \end{equation}
+      </p>
+    </div>
+
+    <p class="article-copy">For example, using a consistent 1–10 scale where higher ease means less effort:</p>
+
+    <table class="example-table">
+      <thead>
+        <tr><th>Idea</th><th>Impact</th><th>Confidence</th><th>Ease</th><th>ICE</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Improve onboarding</td><td>8</td><td>7</td><td>6</td><td>336</td></tr>
+        <tr><td>Add dashboard filters</td><td>6</td><td>8</td><td>8</td><td>384</td></tr>
+      </tbody>
+    </table>
+
+    <p class="article-copy">With these assumptions, dashboard filters rank higher. Teams sometimes average rather than multiply ICE ratings; either can work, but use one method consistently. ICE is useful for quickly sorting experiments or product ideas when estimates are available but detailed cost-of-delay data is not.</p>
+
+    <h2>WSJF: Weighted Shortest Job First</h2>
+    <p class="article-copy">WSJF compares the cost of delaying work with the time or effort needed to finish it. A common formulation is:</p>
+
+    <div class="formula-card">
+      <p lang="latex">
+        \begin{equation}
+        \mathrm{WSJF} =
+        \frac{\mathrm{Cost\ of\ Delay}}{\mathrm{Job\ Duration}}
+        \end{equation}
+      </p>
+    </div>
+
+    <p class="article-copy">Cost of Delay is often estimated from relative scores for user or business value, time criticality, and risk reduction or opportunity enablement. For example:</p>
+
+    <div class="formula-card">
+      <p lang="latex">
+        \begin{equation}
+        \mathrm{Cost\ of\ Delay} =
+        \mathrm{Value} + \mathrm{Time\ Criticality}
+        + \mathrm{Risk\ Reduction}
+        \end{equation}
+      </p>
+    </div>
+
+    <table class="example-table">
+      <thead>
+        <tr><th>Work item</th><th>Value</th><th>Time criticality</th><th>Risk reduction</th><th>Duration</th><th>WSJF</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Fix payment failure</td><td>8</td><td>9</td><td>7</td><td>3</td><td>8</td></tr>
+        <tr><td>Internal refactor</td><td>4</td><td>2</td><td>6</td><td>4</td><td>3</td></tr>
+      </tbody>
+    </table>
+
+    <p class="article-copy">In this example, the payment fix has a higher WSJF score, so it is the stronger candidate to do first. WSJF is particularly useful when comparing work with different sizes and urgency. Keep estimates on a shared relative scale, revisit them as conditions change, and use team judgment alongside the ranking.</p>
+
+    <script>
+      LatexIT.add('p', true);
+    </script>
+  </body>
+</html>
